@@ -1,0 +1,25 @@
+django/contrib/admin/filters.py
+  h_578feb921d644c 688-694,696
+  h_578feb921d644c 78-81,660-665,672,681,704,711
+django/contrib/admin/options.py
+  h_578feb921d644c 2442-2443
+docs/ref/contrib/admin/filters.txt
+  h_578feb921d644c 171-172,180
+tests/admin_filters/test_selenium.py
+  h_578feb921d644c 1-76
+tests/admin_filters/test_urls.py
+  h_578feb921d644c 1-15
+tests/admin_filters/tests.py
+  h_578feb921d644c 27-28,2081-2383
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5cb0ddd1ffeb6fb999360b4c9d7f40ed98c29cc1",
+  "prompts": {},
+  "humans": {
+    "h_578feb921d644c": {
+      "author": "NAYAN SHARMA <nayansharma8123@gmail.com>"
+    }
+  }
+}
